@@ -1,0 +1,24 @@
+# satu signature per baris
+lockbit
+brain cipher
+ransom
+vssadmin delete shadows
+wmic shadowcopy delete
+bcdedit /set {default} recoveryenabled no
+.lockbit
+mimikatz
+sekurlsa::logonpasswords
+powershell -enc
+powershell -nop -w hidden
+certutil -urlcache
+cmd.exe /c whoami
+nc -e /bin
+failed password for root
+failed password for invalid user admin
+union select
+' or 1=1
+../../etc/passwd
+/etc/shadow
+<script>alert(
+wp-admin/admin-ajax.php?action=revslider
+${jndi:ldap
