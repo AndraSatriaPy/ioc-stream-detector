@@ -116,7 +116,7 @@ tail -F /var/log/nginx/access.log | python run_pipeline.py --logs - --iocs data/
 
 ---
 
-## 👥 Anggota Kelompok 1
+## 👥 Anggota Kelompok 3
 
 **Mata Kuliah:** Desain dan Analisi Algoritma
 
